@@ -83,7 +83,7 @@ fn second(file_path: &str) -> Result<(), Box<dyn Error>> {
         }
     }
 
-    println!("result {}", card_counts.values().into_iter().sum::<u32>());
+    println!("result {}", card_counts.values().sum::<u32>());
 
     Ok(())
 }
